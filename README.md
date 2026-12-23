@@ -2,7 +2,7 @@
 
 An 80 W luminaire is scheduled for 30 W for two hours, 20 W for three and 10 W for three. Moving one hour from low to high raises nightly use from 150 to 170 Wh. The proposed 40 Ah pack provides 512 Wh nominal. At an assumed 80% delivery it falls 40.4 Wh short over three baseline nights. With a hypothetical 50 Ah upgrade at the same fraction, the three-night cushion falls from 62 to 2 Wh.
 
-[Open calculator](https://huggingface.co/spaces/JieyaoLighting/solar-street-light-power-check) · [Report and data](https://doi.org/10.5281/zenodo.25548621) · [Jieyao Lighting](https://www.jieyaolighting.com) · [Source](https://github.com/Jay-xu888/solar-street-light-power-check)
+[Open calculator](https://huggingface.co/spaces/JieyaoLighting/solar-street-light-power-check) · [Report and data](https://doi.org/10.5281/zenodo.25548621) · [Buyer guide](https://www.jieyaolighting.com/news/how-to-check-the-real-wattage-of-a-solar-street-light) · [Jieyao Lighting](https://www.jieyaolighting.com) · [Source](https://github.com/Jay-xu888/solar-street-light-power-check)
 
 ## Reproduce
 
